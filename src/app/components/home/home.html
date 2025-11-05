@@ -1,0 +1,7 @@
+<h1>Home</h1>
+<div *ngIf="loading">Caricamento…</div>
+<ul *ngIf="!loading">
+  <li *ngFor="let t of todos">
+    <input type="checkbox" [checked]="t.completed" /> {{ t.title }}
+  </li>
+</ul>
